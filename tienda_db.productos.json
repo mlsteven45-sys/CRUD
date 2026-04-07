@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "69c5cf46bf53d9efd6e5941e"
+  },
+  "nombre": "Dron Espia",
+  "precio": 1250000,
+  "categoria": "Drones/Gobierno",
+  "stock": 200,
+  "createdAt": {
+    "$date": "2026-03-27T00:28:54.418Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-07T00:09:23.498Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d44520d5fd28fab764bbd0"
+  },
+  "nombre": "Care pene",
+  "precio": 250000,
+  "categoria": "Periféricos",
+  "stock": 10,
+  "createdAt": {
+    "$date": "2026-04-06T23:43:28.589Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-06T23:43:28.589Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d4459bd5fd28fab764bbd2"
+  },
+  "nombre": "Dron DJI Mini 3",
+  "precio": 250000,
+  "categoria": "Drones",
+  "stock": 10,
+  "createdAt": {
+    "$date": "2026-04-06T23:45:31.491Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-06T23:45:31.491Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d4475fd5fd28fab764bbd4"
+  },
+  "nombre": "Dron DJI Mini 3",
+  "precio": 250000,
+  "categoria": "Drones",
+  "stock": 10,
+  "createdAt": {
+    "$date": "2026-04-06T23:53:03.105Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-06T23:53:03.105Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d447e4d5fd28fab764bbd6"
+  },
+  "nombre": "Dron DJI Mini 3",
+  "precio": 250000,
+  "categoria": "Drones",
+  "stock": 10,
+  "createdAt": {
+    "$date": "2026-04-06T23:55:16.672Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-06T23:55:16.672Z"
+  },
+  "__v": 0
+}]
